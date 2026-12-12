@@ -1,0 +1,21 @@
+# LangChain core
+langchain
+langchain-core
+langchain-community
+
+# Ollama integration
+langchain-ollama
+
+# Chroma vector database
+langchain-chroma
+chromadb
+
+# Text splitting
+langchain-text-splitters
+
+# Environment variables (optional)
+python-dotenv
+
+# Jupyter Notebook support
+notebook
+ipykernel
